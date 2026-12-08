@@ -1,0 +1,7 @@
+* {box-sizing: border-box;}
+
+/* PROPERTIES */
+:root {--color-primary: rgb(26, 185, 197);}
+:root {--color-text: rgb(75, 55, 60);}
+
+/* NAVIGATION */
