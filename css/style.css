@@ -3,32 +3,67 @@
 /* PROPERTIES */
 :root {--color-primary: rgb(26, 185, 197);}
 :root {--color-text: rgb(75, 55, 60);}
+:root {--color-secondary: rgb(20, 160, 170);}
+:root {--color-highlight: rgb(236, 164, 7);}
+:root {--font-heading: "Coiny", "Arial", "sans-serif"}
+:root {--font-text: "Roboto Mono", "Arial", "sans-serif"}
+
 
 /* NAVIGATION */
+nav a {
+    display: block;
+}
 
+a:hover, a:focus-visible {
+    color: var(--color-highlight);
+    top: 0;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100% default;
+
+}
 
 /* TYPOGRAPHY */
 body {
     font-size: 1rem;
     line-height: 1.6;
     color: var(--color-text);
+    background-color: var(--color-primary);
 }
 
 h1 {
+    font-family: var(--font-heading);
     font-size: 2.5rem;
     font-weight: 700;
     line-height: 1.2;
 }
 h2 {
+    font-family: var(--font-heading);
     font-size: 1.8rem;
     font-weight: 600;
     line-height: 1.3;
 }
 h3 {
+    font-family: var(--font-heading);
     font-size: 1.3rem;
     font-weight: 600;
     line-height: 1.4;
 }
 p {
-    
+    font-family: var(--font-text);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+small {
+    font-size: 0.875rem;
+    color: var(--color-text);
+}
+
+
+/* HEADER/FOOTER */
+header, footer {
+    background-color: var(--color-secondary);
+    padding: 5rem 2rem; 
 }
