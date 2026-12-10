@@ -95,7 +95,20 @@ header, footer {
     padding: 1.75rem 0.5rem; 
 }
 
-/* Almost Everything */
-.container {
-    text-align: center;
+/* FORM */
+input, select, textarea {
+    font-family: inherit;
+    border: 1px solid;
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+    color: inherit;
+
 }
+
+label {
+    font-family: var(--font-text);
+}
+legend {
+    font-family: var(--font-text)
+}
+
