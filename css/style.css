@@ -109,3 +109,15 @@ input, select, textarea {
 li, label, legend {
     font-family: var(--font-text);
 }
+
+/* Responsive Design */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 400px) {
+    nav ul {
+        flex-direction: column; 
+    }
+}
